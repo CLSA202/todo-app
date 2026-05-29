@@ -1,0 +1,16 @@
+{
+  "name": "taskflow-todo-app",
+  "version": "1.0.0",
+  "description": "Interactive browser-based Todo App — ABCodes Milestone I",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . --listen 8080",
+    "dev": "npx serve . --listen 8080"
+  },
+  "keywords": ["todo", "javascript", "localStorage"],
+  "author": "Sule",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.3"
+  }
+}
